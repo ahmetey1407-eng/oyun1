@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prospecting"
+  short_description: "B2B prospect kriteri ve liste plani"
+  default_prompt: "In opencode'da, use the $prospecting skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

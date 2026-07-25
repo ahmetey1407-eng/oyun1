@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Plan"
+  short_description: "AARRR cok kanalli pazarlama plani"
+  default_prompt: "In opencode'da, use the $marketing-plan skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

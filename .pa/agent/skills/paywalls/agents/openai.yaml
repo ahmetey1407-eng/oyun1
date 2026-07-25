@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paywalls"
+  short_description: "Paywall ve upgrade akisi optimizasyonu"
+  default_prompt: "In opencode'da, use the $paywalls skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

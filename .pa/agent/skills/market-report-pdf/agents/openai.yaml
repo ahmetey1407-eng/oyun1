@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Report Pdf"
+  short_description: "Markdown raporunu PDF teslimine cevirme"
+  default_prompt: "In opencode'da, use the $market-report-pdf skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

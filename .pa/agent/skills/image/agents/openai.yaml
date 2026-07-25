@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image"
+  short_description: "opencode ile pazarlama gorseli promptu uret"
+  default_prompt: "In opencode'da, use the $image skill in this workspace, write a detailed prompt, generate an image via opencode image generation prompt akisi, and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

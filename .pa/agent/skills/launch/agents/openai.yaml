@@ -1,0 +1,4 @@
+interface:
+  display_name: "Launch"
+  short_description: "Urun ve kampanya lansman plani"
+  default_prompt: "In opencode'da, use the $launch skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

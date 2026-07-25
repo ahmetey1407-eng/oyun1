@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Ads"
+  short_description: "Platforma ozel reklam metni paketi"
+  default_prompt: "In opencode'da, use the $market-ads skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

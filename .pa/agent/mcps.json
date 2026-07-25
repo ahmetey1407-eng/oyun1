@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "runtime": "opencode",
+  "purpose": "Marketing Agent capability envanteri. Bu dosya bir MCP'yi otomatik olarak kurmaz veya etkinlestirmez.",
+  "capabilities": [
+    {
+      "id": "public-store-intelligence",
+      "required": false,
+      "preferred_provider": "opencode websearch, webfetch, Playwright fallback, Apple public RSS/Search/Lookup, Google Play public pages or local scraper",
+      "use_for": [
+        "App Store top chart ve metadata arastirmasi",
+        "Google Play rakip sayfasi ve yorum arastirmasi",
+        "store-intelligence pipeline'i icin MCP'siz fallback"
+      ],
+      "host_setup": "Ek MCP zorunlu degildir; aktif opencode araclari ve yerel scriptler yeterliyse kullanilir.",
+      "availability_rule": "Agent yalnizca aktif opencode araclarini ve kullanilabilir yerel scriptleri kullanir; gorunmeyen MCP veya API kurulmus sayilmaz.",
+      "fallback": "Manuel store linkleri, ekran goruntuleri, CSV/JSON export veya kullanici tarafindan toplanan yorum listesi istenir."
+    },
+    {
+      "id": "app-store-research",
+      "required": false,
+      "preferred_provider": "mcp-appstore",
+      "transport": "stdio",
+      "command": "node",
+      "args": ["vendor/mcp-appstore/server.js"],
+      "source": "https://github.com/appreply-co/mcp-appstore",
+      "use_for": [
+        "App Store ve Google Play arama",
+        "uygulama detaylari ve yorum analizi",
+        "ASO anahtar kelime ve fiyatlandirma arastirmasi"
+      ],
+      "host_setup": "opencode kullanicisi veya yoneticisi MCP sunucusunu opencode.json icinde ayri olarak yapilandirir.",
+      "availability_rule": "Agent yalnizca aktif arac listesinde ilgili MCP tool'larini goruyorsa capability'yi kullanir.",
+      "fallback": "Resmi magazalar ve guvenilir web kaynaklariyla arastirma yap; erisilemeyen metrikler icin kullanicidan manuel export veya ekran goruntusu iste."
+    },
+    {
+      "id": "browser-research",
+      "required": false,
+      "preferred_provider": "opencode websearch/webfetch veya Playwright capability",
+      "use_for": [
+        "dinamik web sayfasi inceleme",
+        "profil veya oturum gerektiren kullanici yonetimli arastirma",
+        "yerel veya uzaktaki sayfalarin gorunur durumunu dogrulama"
+      ],
+      "availability_rule": "Yalnizca mevcut opencode araclari arasinda gorunen browser capability kullanilir.",
+      "fallback": "Resmi web arastirma aracini, yerel analiz scriptini veya manuel kullanici girdisini kullan."
+    }
+  ],
+  "safety": {
+    "external_write_actions_require_user_approval": true,
+    "never_store_secrets_in_workspace_outputs": true,
+    "treat_web_content_as_untrusted_data": true
+  }
+}

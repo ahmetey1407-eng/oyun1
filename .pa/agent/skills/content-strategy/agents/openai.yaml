@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Strategy"
+  short_description: "Kanal ve format bazli icerik stratejisi"
+  default_prompt: "In opencode'da, use the $content-strategy skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Competitors"
+  short_description: "Coklu rakip karsilastirma raporu"
+  default_prompt: "In opencode'da, use the $market-competitors skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

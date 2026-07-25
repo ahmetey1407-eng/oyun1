@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social"
+  short_description: "Sosyal post ve gorsel akisi"
+  default_prompt: "In opencode'da, use the $social skill in this workspace, apply opencode image generation prompt akisi for visual posts, and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

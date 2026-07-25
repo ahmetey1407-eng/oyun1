@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Psychology"
+  short_description: "Etik davranissal pazarlama ilkeleri"
+  default_prompt: "In opencode'da, use the $marketing-psychology skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

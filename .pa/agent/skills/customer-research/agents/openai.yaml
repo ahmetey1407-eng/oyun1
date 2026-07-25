@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Research"
+  short_description: "Musteri arastirmasi ve JTBD sentezi"
+  default_prompt: "In opencode'da, use the $customer-research skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

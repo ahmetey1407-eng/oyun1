@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Research"
+  short_description: "Kanitli web ve URL arastirmasi"
+  default_prompt: "In opencode'da, use the $web-research skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

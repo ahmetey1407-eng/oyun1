@@ -1,0 +1,4 @@
+interface:
+  display_name: "Community Marketing"
+  short_description: "Topluluk pazarlamasi ve baglilik plani"
+  default_prompt: "In opencode'da, use the $community-marketing skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

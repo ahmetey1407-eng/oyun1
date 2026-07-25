@@ -1,0 +1,788 @@
+{
+    "schema_version":  "1.0",
+    "version":  "v5.5.2",
+    "hash_algorithm":  "SHA-256",
+    "generated_at":  "deterministic",
+    "files":  [
+                  {
+                      "path":  ".gitignore",
+                      "sha256":  "aac49148a530b797b2213f2bcea8bdddcb7c0374b761d88e600001c8fa92c417",
+                      "size":  28
+                  },
+                  {
+                      "path":  "AGENTS.md",
+                      "sha256":  "a64799d6feefe706237ee23469ed5bfcbffa566f9205a2dde7dc07fb90308430",
+                      "size":  13403
+                  },
+                  {
+                      "path":  "agents/analytics-master.md",
+                      "sha256":  "57335653f62d32ab5c29c6e01603e54287b97a2c9c4336f28b4121b6e49829a6",
+                      "size":  7560
+                  },
+                  {
+                      "path":  "agents/brand-guardian.md",
+                      "sha256":  "9901c00e407313e84ab094dea6b52978da9f45be7ae430ced9cac7b1a7f03e9b",
+                      "size":  4889
+                  },
+                  {
+                      "path":  "agents/campaign-manager.md",
+                      "sha256":  "57a149c8f5b57b66ff0c1c1d0132588da2d585ad28282a318f6711f761bd1ee6",
+                      "size":  7382
+                  },
+                  {
+                      "path":  "agents/content-creator.md",
+                      "sha256":  "f6db873afe711e7b723ee0ca5353545a9f82b7815f25e15c42e9cb4d061c402f",
+                      "size":  7886
+                  },
+                  {
+                      "path":  "agents/growth-hacker.md",
+                      "sha256":  "12c15c3d018d8d4fe8056cbc803ed3cbfe7b3b9349669b01bcbf7f56fda7762c",
+                      "size":  4793
+                  },
+                  {
+                      "path":  "agents/investor-readiness-advisor.md",
+                      "sha256":  "a57714a4a9675cd52cc2de4bbaca0d82cee85251fdad03f5d72648061b58fa65",
+                      "size":  7493
+                  },
+                  {
+                      "path":  "agents/launch-commander.md",
+                      "sha256":  "08d3695df82b92376c6d4d82cdc570b6e000938809cc97093cc488847da663a3",
+                      "size":  4607
+                  },
+                  {
+                      "path":  "agents/market-expansion-advisor.md",
+                      "sha256":  "84f1f127e5d7bb0271d77dc39b39d2611e7ab943567af5e7ca6d295efa3e05e0",
+                      "size":  13520
+                  },
+                  {
+                      "path":  "agents/market-scout.md",
+                      "sha256":  "29d14de3563ac820511fed34581c252879eb69f889f43ff13414c02abe925fc9",
+                      "size":  13146
+                  },
+                  {
+                      "path":  "agents/onboarding-guide.md",
+                      "sha256":  "7703afedb3f0dc90eed10c34701bf048edb302deffda8b7404f0dd9f338e6ae5",
+                      "size":  14099
+                  },
+                  {
+                      "path":  "agents/orchestrator.md",
+                      "sha256":  "db32b6f27f7d68295fde9c53e13d15cc8a7b617c6c489fffa42c49e6c048533d",
+                      "size":  19833
+                  },
+                  {
+                      "path":  "agents/outreach-specialist.md",
+                      "sha256":  "7a8f8eabd507980a71299ea8f62198e56333061b8c20c69c6c74b7c3f1abd92d",
+                      "size":  7559
+                  },
+                  {
+                      "path":  "agents/product-architect.md",
+                      "sha256":  "fbd57790ed1426151240dddd3c1e57d85f83b299dacc292420d7ae3ce21f8e56",
+                      "size":  8197
+                  },
+                  {
+                      "path":  "agents/schedule-coordinator.md",
+                      "sha256":  "e01205ae0814baf099e3e49813a988525bc445d9f7c0ee5c83e66dff87d7dc69",
+                      "size":  6155
+                  },
+                  {
+                      "path":  "agents/strategy-analyst.md",
+                      "sha256":  "56fea53669b636a055b8fd48f51f0b31d22f75bb5b1d8c866b4eafa2a940a3c5",
+                      "size":  7097
+                  },
+                  {
+                      "path":  "agent-version.json",
+                      "sha256":  "d46550ca841c568424fff7abaa2faa7ce767de3232e932a24e1e5f1ec0e5f846",
+                      "size":  135
+                  },
+                  {
+                      "path":  "ARCHITECTURE.md",
+                      "sha256":  "6650976dffd9cd5e28851e02bed94e1d9fa1113e595b92318b82691807de6e87",
+                      "size":  7568
+                  },
+                  {
+                      "path":  "mcps.json",
+                      "sha256":  "de7e6c518d4c70a1c9fe759891d67b1620c2f70ffaccc4adf5ce9def0b682401",
+                      "size":  2676
+                  },
+                  {
+                      "path":  "pipelines/competitor-attack.md",
+                      "sha256":  "065bb80f2754b37bfd9ba42de7d7f1b8022bfcc41106912b1029d7baa7d58493",
+                      "size":  3894
+                  },
+                  {
+                      "path":  "pipelines/competitor-gap.md",
+                      "sha256":  "11ff796dc0dc00412518b51f9a0d02c6deda56ae06a86b782e6552d9441749bb",
+                      "size":  3714
+                  },
+                  {
+                      "path":  "pipelines/complaint-mining.md",
+                      "sha256":  "6fa13833ffaf45613ce15c353ea8efbde8b7205d2f7496281e723a3a72828968",
+                      "size":  4716
+                  },
+                  {
+                      "path":  "pipelines/content-machine.md",
+                      "sha256":  "32a9bca67b2aa6074c642898f5eec20d90341202b728ae6a137f11c058c694e9",
+                      "size":  5270
+                  },
+                  {
+                      "path":  "pipelines/feedback-improvement.md",
+                      "sha256":  "649491738e67eefc01b5b916f027a3cf004ac3c1007e809f884e882b1810543d",
+                      "size":  8056
+                  },
+                  {
+                      "path":  "pipelines/fundraising-readiness.md",
+                      "sha256":  "8c57cc76dd52e3e6c02fb4b848331177df94e3e09b189ff794da70d401546cfe",
+                      "size":  7747
+                  },
+                  {
+                      "path":  "pipelines/growth-engine.md",
+                      "sha256":  "31521c11c996e3c04e2d59ea1377c1d079e57ba457d7a3ca2b056d4da59f9e4b",
+                      "size":  5328
+                  },
+                  {
+                      "path":  "pipelines/idea-discovery.md",
+                      "sha256":  "6cdea1d5d93eef85f0b73a2cd16c901bc2b70b744ec18136a2b6e47718144541",
+                      "size":  9768
+                  },
+                  {
+                      "path":  "pipelines/idea-to-prd.md",
+                      "sha256":  "a83ccf215b2ac3c936370984e445fd9fbd54b8a7a8f1307e99deeb75cedeb936",
+                      "size":  19278
+                  },
+                  {
+                      "path":  "pipelines/international-market-expansion.md",
+                      "sha256":  "edd07cd630c900af536dc2ed1011bb644c67e89a12882b6cf17eab6963617107",
+                      "size":  11889
+                  },
+                  {
+                      "path":  "pipelines/local-business-launch.md",
+                      "sha256":  "39b558b3ae7707bce54ee8853b9aae124d49f59b60d1a690abaa0fff09dd6925",
+                      "size":  15998
+                  },
+                  {
+                      "path":  "pipelines/mvp-launch.md",
+                      "sha256":  "0b0ec220e8f7dc433e47bd72c3ff5cc84198d06b4f4030c1404eb415196b7325",
+                      "size":  7422
+                  },
+                  {
+                      "path":  "pipelines/outbound-sales.md",
+                      "sha256":  "feff07d1ddec67f3419c1d4a247b5e423f4bf95c7451e3cc0c6daa4aefcd5716",
+                      "size":  11285
+                  },
+                  {
+                      "path":  "pipelines/store-intelligence.md",
+                      "sha256":  "5e97a8e8929b86a3e57c1f8067feef4805ed7131f2d2a1d6fb3273f3cce3e873",
+                      "size":  8210
+                  },
+                  {
+                      "path":  "pipelines/trend-to-product.md",
+                      "sha256":  "2364f3d6e50ab57bd01a026354299c77ff9313221cf970210a8c92f7a96dba4e",
+                      "size":  3603
+                  },
+                  {
+                      "path":  "pipelines/user-advantage-fit.md",
+                      "sha256":  "c0a6597baa161103b774d7054c1d6f312b29717cadf363652ce520b32d600261",
+                      "size":  4332
+                  },
+                  {
+                      "path":  "QUICKSTART.md",
+                      "sha256":  "613f40c9b3c5a4eb55c40eecfd751650fecebd3fb48a7641de61981e91921888",
+                      "size":  4359
+                  },
+                  {
+                      "path":  "scripts/analyze_page.py",
+                      "sha256":  "38cacff00a5ba3e19824ec794722d326b5acdf2f413db4c2b199a2a5682d5988",
+                      "size":  7159
+                  },
+                  {
+                      "path":  "scripts/check-onboarding-update.ps1",
+                      "sha256":  "8f92ddd780475cc220047e8c5cfbeaadb3c5b52dbb0d86a04d90186512c8fe4a",
+                      "size":  2029
+                  },
+                  {
+                      "path":  "scripts/check-onboarding-update.sh",
+                      "sha256":  "9d45c471349d4e6f2fef6978c57a9fe512235983d2473e491301aca61cea63f7",
+                      "size":  1166
+                  },
+                  {
+                      "path":  "scripts/check-update.ps1",
+                      "sha256":  "ee2663618d358adf01f4b92b1cf0c2c001a495c828597575f4d74f5b553e8220",
+                      "size":  4469
+                  },
+                  {
+                      "path":  "scripts/check-update.sh",
+                      "sha256":  "b61b731a9bd8c16088e91285526e0e1f5a4e04a9091e6eaf98161dcd4f1dcf95",
+                      "size":  4216
+                  },
+                  {
+                      "path":  "scripts/competitor_scanner.py",
+                      "sha256":  "f78f52cc386145397672000daee9d79253008e436e268a7ae2f5417240e869f1",
+                      "size":  3682
+                  },
+                  {
+                      "path":  "scripts/estimate_revenue.py",
+                      "sha256":  "71be94103ad280528e068e5b79761e4180921415b18c8f778612dbc91b3292d7",
+                      "size":  4827
+                  },
+                  {
+                      "path":  "scripts/generate_pdf_report.py",
+                      "sha256":  "eb058a09c273ed7da989493807f3af2eb5d469ff5cd51db3e797cd5a78e3e335",
+                      "size":  6830
+                  },
+                  {
+                      "path":  "scripts/google_trends.py",
+                      "sha256":  "a7ee87397aec2f8c28744281971623d3601df2182e13170d459f3b9a4b08531b",
+                      "size":  3820
+                  },
+                  {
+                      "path":  "scripts/healthcheck.ps1",
+                      "sha256":  "898feb50650fdf1b7d816115c8e223e9159a5c46b737029235969cb7a0a72c31",
+                      "size":  9634
+                  },
+                  {
+                      "path":  "scripts/reconcile-workspace-state.ps1",
+                      "sha256":  "25f6a02cee5b289ce6ee83e0ca541cc36c053617b8933e004be2c678d670bb3d",
+                      "size":  4067
+                  },
+                  {
+                      "path":  "scripts/reddit_scraper.py",
+                      "sha256":  "515db0ae47bff6c6baaf2d70ae345da0f216c6954a3dc8563bae0b95607a055b",
+                      "size":  6913
+                  },
+                  {
+                      "path":  "scripts/roi_calculator.py",
+                      "sha256":  "ae7a88cd7ae2a9527b20ff623c30c2a69b05e26cda70e335d783e03d992181af",
+                      "size":  5138
+                  },
+                  {
+                      "path":  "scripts/social_calendar.py",
+                      "sha256":  "2aa7447aa44854fe031ba2d07435f36d20b462094ef93b2619270c83ebf03250",
+                      "size":  4865
+                  },
+                  {
+                      "path":  "scripts/test_mvp_compatibility.ps1",
+                      "sha256":  "93ef37fa288b071704111810ec299b6d1d7839a828f83257d928e85001bef2a8",
+                      "size":  23900
+                  },
+                  {
+                      "path":  "scripts/update-agent.ps1",
+                      "sha256":  "41591e92a4c25e7012fcf151cced35adce1facef4fd8b0dcb8c11927ee5e7f15",
+                      "size":  12859
+                  },
+                  {
+                      "path":  "scripts/update-agent.sh",
+                      "sha256":  "15926aadbcbe6c39e7bd3b0f442b9338721e289aeada28049d9952d6b99a28f1",
+                      "size":  9137
+                  },
+                  {
+                      "path":  "scripts/update-onboarding.ps1",
+                      "sha256":  "1f91bf713628d2024442d3625de4d1a27ff2f2d8d8b383f068cd0edc67b07c0f",
+                      "size":  1486
+                  },
+                  {
+                      "path":  "scripts/update-onboarding.sh",
+                      "sha256":  "7bdcbaab3a56ad534d558006dec5d1bf8475ee5c05cb77c8d91a00d3f2b5b384",
+                      "size":  1674
+                  },
+                  {
+                      "path":  "SKILLS.md",
+                      "sha256":  "5dea92fed4f6a7674d99976d98a9f9dacf2eafb61fb0a19beb97d98da4956f6c",
+                      "size":  12428
+                  },
+                  {
+                      "path":  "skills/ad-creative/agents/openai.yaml",
+                      "sha256":  "d88ce35129542bb964c55b462a554bbfa2b0d8e60506e9cb290e76700946bca7",
+                      "size":  302
+                  },
+                  {
+                      "path":  "skills/ad-creative/SKILL.md",
+                      "sha256":  "6aaa3bfe5efcc37b29d2bcc5d6f15dfab3f66fc5daf1470b7debcfc643221202",
+                      "size":  13068
+                  },
+                  {
+                      "path":  "skills/ads/agents/openai.yaml",
+                      "sha256":  "fcfd98ddbde3eecbd85f98c9dd7954cc2874a62dee7e116790e8fb5d665c87ce",
+                      "size":  279
+                  },
+                  {
+                      "path":  "skills/ads/SKILL.md",
+                      "sha256":  "c96748890a7ccf661ebe0c592d1bfd0b58555fbb2a7af9a00801a8e71165ec71",
+                      "size":  13732
+                  },
+                  {
+                      "path":  "skills/ai-seo/agents/openai.yaml",
+                      "sha256":  "db7eddbcbe2a8b945ce9c8c618f45168a4aab385447215eb863c67719b734f99",
+                      "size":  286
+                  },
+                  {
+                      "path":  "skills/ai-seo/SKILL.md",
+                      "sha256":  "1301cc23c4b71e04ce2d0de806d2474bf07d8056ff60a8c7023cd3406b5a9028",
+                      "size":  3067
+                  },
+                  {
+                      "path":  "skills/analytics/agents/openai.yaml",
+                      "sha256":  "b79ea1243eb40625d6d705dee331adf309656d13e3ab92649d6b6bea38e10016",
+                      "size":  290
+                  },
+                  {
+                      "path":  "skills/analytics/SKILL.md",
+                      "sha256":  "497df8c0acfc0ca301514b03d60f14cbbec0cd32ad6cc18ab42046a3e25ec743",
+                      "size":  7892
+                  },
+                  {
+                      "path":  "skills/aso/agents/openai.yaml",
+                      "sha256":  "b8ef74dacb030a5dc2547f75a2e09044862bae95c4c7f5b4081632f4a069ef62",
+                      "size":  284
+                  },
+                  {
+                      "path":  "skills/aso/SKILL.md",
+                      "sha256":  "42f2d3bfee37aa68f207e764507f4cb1cef23e995e0980f0e8d9fe5b419484d2",
+                      "size":  2701
+                  },
+                  {
+                      "path":  "skills/churn-prevention/agents/openai.yaml",
+                      "sha256":  "687cbd90ad85d20cfb156ec8a74a93bbba0d6ec676c531b39ae57a8af8d96fdf",
+                      "size":  310
+                  },
+                  {
+                      "path":  "skills/churn-prevention/SKILL.md",
+                      "sha256":  "d3af556bff0bd2bb5ef368d65303ee86b724a91899aa7660f55b38dd6080b5eb",
+                      "size":  17895
+                  },
+                  {
+                      "path":  "skills/cold-email/agents/openai.yaml",
+                      "sha256":  "32ff247cd44767b9e0d2ed4165a657594aa362f2923527512928f7c503f15c2f",
+                      "size":  292
+                  },
+                  {
+                      "path":  "skills/cold-email/SKILL.md",
+                      "sha256":  "8cf795ee614fb2b0d7dae69ced6ae2cf239ae4a2128d3c9027985e00fe47464b",
+                      "size":  6781
+                  },
+                  {
+                      "path":  "skills/co-marketing/agents/openai.yaml",
+                      "sha256":  "db88939d404127b88a48849036626f13c24a95751ce7bacca5affdf466cc586d",
+                      "size":  312
+                  },
+                  {
+                      "path":  "skills/co-marketing/SKILL.md",
+                      "sha256":  "c4df54f836a6763c107e185a16eef117b9916606683b06abba58c88f8fd1c90a",
+                      "size":  10154
+                  },
+                  {
+                      "path":  "skills/community-marketing/agents/openai.yaml",
+                      "sha256":  "346d10b93407edc27a7fd56b922281b12815095f8ec0b9030b747b3de6880a5b",
+                      "size":  316
+                  },
+                  {
+                      "path":  "skills/community-marketing/SKILL.md",
+                      "sha256":  "d0fda62fed94787883f6c6fe66a166f486f8acce64f919c789227e45ef992c5c",
+                      "size":  8427
+                  },
+                  {
+                      "path":  "skills/competitor-profiling/agents/openai.yaml",
+                      "sha256":  "d44bc553b11a4deb71923ac8ca635cc1e6aba78adc31038130022c24add5f5b1",
+                      "size":  314
+                  },
+                  {
+                      "path":  "skills/competitor-profiling/SKILL.md",
+                      "sha256":  "ba8e814958b1a9610a4c8fcbcb60527dad33f41083dcc1cf34c9d868f3b55938",
+                      "size":  2690
+                  },
+                  {
+                      "path":  "skills/competitors/agents/openai.yaml",
+                      "sha256":  "72650f725e867872c5014aeb066670c86a95f0ebe4596a3df5ddad151ce8a455",
+                      "size":  305
+                  },
+                  {
+                      "path":  "skills/competitors/SKILL.md",
+                      "sha256":  "938e8ac260a7cda91b7a4a18a8a5c171978d25991ff0a3d5ee7fe115bc38f281",
+                      "size":  8352
+                  },
+                  {
+                      "path":  "skills/content-strategy/agents/openai.yaml",
+                      "sha256":  "9934b5ae6ea405c13cf4827684495bdf5d04716b0273f73e2a3825beea40180d",
+                      "size":  311
+                  },
+                  {
+                      "path":  "skills/content-strategy/SKILL.md",
+                      "sha256":  "70bec4164b3d540da1833ef42dc98e8a24f2146bdfe72c96863514f4d8f2363e",
+                      "size":  11710
+                  },
+                  {
+                      "path":  "skills/copy-editing/agents/openai.yaml",
+                      "sha256":  "050fb89f389d405e6e7e5c85297f1638965264da8b46bb99c91fdb2803eea07e",
+                      "size":  304
+                  },
+                  {
+                      "path":  "skills/copy-editing/SKILL.md",
+                      "sha256":  "290643427674c52e1dc136c253bea4989653333976e53e7660842d918d47bedd",
+                      "size":  14491
+                  },
+                  {
+                      "path":  "skills/copywriting/agents/openai.yaml",
+                      "sha256":  "5ee3136b86cb552b8275243a1174e8d3bd1b92fadcfe7aeb97c90666125017d8",
+                      "size":  296
+                  },
+                  {
+                      "path":  "skills/copywriting/SKILL.md",
+                      "sha256":  "e3ea75a0c37d7d39eaeab60dc05b91fb2c663a295f7d2e0ea5dfe08b33a4ae01",
+                      "size":  6969
+                  },
+                  {
+                      "path":  "skills/customer-research/agents/openai.yaml",
+                      "sha256":  "d9f6ed5d6dc98b3bb1271b185c45370b9947aea7f38471077b6621dc2a3cbf85",
+                      "size":  309
+                  },
+                  {
+                      "path":  "skills/customer-research/SKILL.md",
+                      "sha256":  "1abb80f387df234c4749c1e02277e11bb9c1d71e3664d7275cbc422b386f8768",
+                      "size":  11177
+                  },
+                  {
+                      "path":  "skills/directory-submissions/agents/openai.yaml",
+                      "sha256":  "69554764c512e1d8e94ff5a6b8792b27b75bdb02418e93790f7de9ce5c2c576c",
+                      "size":  316
+                  },
+                  {
+                      "path":  "skills/directory-submissions/SKILL.md",
+                      "sha256":  "5494838e6060c9bb665a2721b15521b3075f8fbeaf15d7175a6c1356b3a8de5f",
+                      "size":  22654
+                  },
+                  {
+                      "path":  "skills/emails/agents/openai.yaml",
+                      "sha256":  "0457ba7e2d914c4d7385d82f94c8dc0856496d28486f6eba9ed25b10074e15cb",
+                      "size":  288
+                  },
+                  {
+                      "path":  "skills/emails/SKILL.md",
+                      "sha256":  "63efc55da52527d15be8a547e27cb9ef703380d6eb9cfd5d158c90bb2924448b",
+                      "size":  8095
+                  },
+                  {
+                      "path":  "skills/fundraising-financials/agents/openai.yaml",
+                      "sha256":  "2b3d179f76c0b58f9d29592f1916ce7ae16735f12a75247d824a479d12b7e3fe",
+                      "size":  323
+                  },
+                  {
+                      "path":  "skills/fundraising-financials/SKILL.md",
+                      "sha256":  "9f68ed4555b79dc852958dae0371b9148de1e1a962659241e9c62768900c710d",
+                      "size":  3360
+                  },
+                  {
+                      "path":  "skills/image/agents/openai.yaml",
+                      "sha256":  "935d1e41b649ffdba9d3a954bf393cf0ae5182fea1077c102a80cac638fd6c66",
+                      "size":  381
+                  },
+                  {
+                      "path":  "skills/image/SKILL.md",
+                      "sha256":  "ee4d879d02dbdaed71b0851187cd0df962f5a4fb7f2b4e84bf37b57dd8169003",
+                      "size":  15903
+                  },
+                  {
+                      "path":  "skills/investment-legal-drafts/agents/openai.yaml",
+                      "sha256":  "7aa3a66e8ad2a30789f846615cd0c2ac31176ff6cfe0ca0053a4826149160c42",
+                      "size":  317
+                  },
+                  {
+                      "path":  "skills/investment-legal-drafts/SKILL.md",
+                      "sha256":  "3661f8d8e610953bc0d40676bc5f9b489d4229bb9fbfeed6ae77e11493ec6248",
+                      "size":  3176
+                  },
+                  {
+                      "path":  "skills/investor-data-room/agents/openai.yaml",
+                      "sha256":  "e30f549714f556f0d77422e921df5109ddd53fa27fad17be4ecbbf96560dfa0f",
+                      "size":  315
+                  },
+                  {
+                      "path":  "skills/investor-data-room/SKILL.md",
+                      "sha256":  "45e1d67de76a58391563cd852ec2c1d08fffd4780672d504b8c17c96a8231fff",
+                      "size":  3044
+                  },
+                  {
+                      "path":  "skills/investor-documents/agents/openai.yaml",
+                      "sha256":  "53efbc2b40f788e7ab16e743f7c0c053bb3c159332979f603ee34bc47b4169c6",
+                      "size":  315
+                  },
+                  {
+                      "path":  "skills/investor-documents/SKILL.md",
+                      "sha256":  "63204c4bcaf403e1a930ae48faad076a86c7a4ff00b688b3a2ef58009da01211",
+                      "size":  3998
+                  },
+                  {
+                      "path":  "skills/launch/agents/openai.yaml",
+                      "sha256":  "023cc54bbd0840522407b87dd8a14c451df33c497eafa5086a6ed95b82adb13f",
+                      "size":  282
+                  },
+                  {
+                      "path":  "skills/launch/SKILL.md",
+                      "sha256":  "8b4ceef7397d5585cd03f5b7467ac9d755ea78251ced8a78cfbd45753101b964",
+                      "size":  12501
+                  },
+                  {
+                      "path":  "skills/lead-magnets/agents/openai.yaml",
+                      "sha256":  "08c03a5abfed746e4f45807c0e9b4f4b3c185bb562f99194a8f0ecea14268939",
+                      "size":  309
+                  },
+                  {
+                      "path":  "skills/lead-magnets/SKILL.md",
+                      "sha256":  "780317144bf7979d7bb298703699abbd237bf0bbc5a18c8ee16244b4fd801481",
+                      "size":  10922
+                  },
+                  {
+                      "path":  "skills/list.md",
+                      "sha256":  "758b90f8d29fdd0e3a2bcd0cfc6a709d6ff70ae46153a2c99814a2173bde8a2a",
+                      "size":  5961
+                  },
+                  {
+                      "path":  "skills/market-ads/agents/openai.yaml",
+                      "sha256":  "080ab7b9a31636525f55a0daf56debb2a3678d333b21b0cf74fbc38f45a501b1",
+                      "size":  294
+                  },
+                  {
+                      "path":  "skills/market-ads/SKILL.md",
+                      "sha256":  "f29a3d618814b139341ae2bd563fa9bd6faac002890261898a009ef69f064a18",
+                      "size":  3750
+                  },
+                  {
+                      "path":  "skills/market-brand/agents/openai.yaml",
+                      "sha256":  "8544b8728125d66f95c0242b7903ebc0098f0498171d5d751eea5a4d33770602",
+                      "size":  289
+                  },
+                  {
+                      "path":  "skills/market-brand/SKILL.md",
+                      "sha256":  "eb71caf7138e9af62d48b98292c8e353e31b6a7ec3d6cf7b6162955545c3a6af",
+                      "size":  3598
+                  },
+                  {
+                      "path":  "skills/market-competitors/agents/openai.yaml",
+                      "sha256":  "7fde67d0e99a5658199a26be99dbca4f73c6c9867b50c51d1232d53b6e7f59be",
+                      "size":  308
+                  },
+                  {
+                      "path":  "skills/market-competitors/SKILL.md",
+                      "sha256":  "cedb843ff46041e7cb514698f051da1c8b8b3736919eac71ae6f55cb42ddef42",
+                      "size":  4253
+                  },
+                  {
+                      "path":  "skills/market-funnel/agents/openai.yaml",
+                      "sha256":  "6557c9f4c22c17c0d78194c7ea8080444d613afdb0469fe2d567d50272d2d773",
+                      "size":  297
+                  },
+                  {
+                      "path":  "skills/market-funnel/SKILL.md",
+                      "sha256":  "560562e701f50d8dfd007fd940e6bcabd95a64bfb2dd86cbb1bd4ca2311ede8d",
+                      "size":  2793
+                  },
+                  {
+                      "path":  "skills/marketing-ideas/agents/openai.yaml",
+                      "sha256":  "84d1c71fc6c11373aebbb73a05e8ac0d4dd65360952ff698992c2de8dbf0e2f6",
+                      "size":  304
+                  },
+                  {
+                      "path":  "skills/marketing-ideas/SKILL.md",
+                      "sha256":  "fcfa4d6ad1ca99dfa3bd32b991d4e17c4c71c72448c1399ec6b3edb42c27acb3",
+                      "size":  4837
+                  },
+                  {
+                      "path":  "skills/marketing-plan/agents/openai.yaml",
+                      "sha256":  "cd8f4efeeefa10005c156435b776ce51657e03fee0af1c7e08ab452a67c03ac3",
+                      "size":  301
+                  },
+                  {
+                      "path":  "skills/marketing-plan/SKILL.md",
+                      "sha256":  "f08b844f9479cb94355b547599c7a9edb818987dc96a35a4695005d575257944",
+                      "size":  20467
+                  },
+                  {
+                      "path":  "skills/marketing-psychology/agents/openai.yaml",
+                      "sha256":  "ff4d4b0436922293e0fe46cce1e1ba4ed70a01cbc0bc781b48b558508222c81d",
+                      "size":  315
+                  },
+                  {
+                      "path":  "skills/marketing-psychology/SKILL.md",
+                      "sha256":  "375c8f8f92f86f41b566fb9513fb278af2b040853be00b5a879a71ac34a9ee89",
+                      "size":  21393
+                  },
+                  {
+                      "path":  "skills/market-proposal/agents/openai.yaml",
+                      "sha256":  "e35a65d07a03cac697758a4e464902ed4e11ec8dece1827ccfcd801806a8aa81",
+                      "size":  305
+                  },
+                  {
+                      "path":  "skills/market-proposal/SKILL.md",
+                      "sha256":  "b599b4ea7961861f619ec83f4708bf35d5b95bbfaac0c7a23b1c781f9693005e",
+                      "size":  3011
+                  },
+                  {
+                      "path":  "skills/market-report/agents/openai.yaml",
+                      "sha256":  "8d050e4cff384cc2be3a24127fd6173db13981cbb340426bb23e022e24a48cda",
+                      "size":  299
+                  },
+                  {
+                      "path":  "skills/market-report/SKILL.md",
+                      "sha256":  "7c50e7520e5252bef1664e353a42650794f93ef8a74911eb04e724ebc66034e9",
+                      "size":  4263
+                  },
+                  {
+                      "path":  "skills/market-report-pdf/agents/openai.yaml",
+                      "sha256":  "61d61625fc194ed8486a25d9e4c56bdca1a03194f6298084418066d6e928834e",
+                      "size":  313
+                  },
+                  {
+                      "path":  "skills/market-report-pdf/SKILL.md",
+                      "sha256":  "f85e0ca43587443bef3163389456cc92f2f9bbb82cb9b3e56421421550583d92",
+                      "size":  3030
+                  },
+                  {
+                      "path":  "skills/offers/agents/openai.yaml",
+                      "sha256":  "403132691c1ec3d34eb8acafc23210a1b209dc0b3b86d8563ede4a5624ef037f",
+                      "size":  299
+                  },
+                  {
+                      "path":  "skills/offers/SKILL.md",
+                      "sha256":  "88547d459886bf83c4e174cfeb1697dc919a2aa4602a69712720564b42137535",
+                      "size":  9485
+                  },
+                  {
+                      "path":  "skills/paywalls/agents/openai.yaml",
+                      "sha256":  "2354b08aab98450cbccf0bce77e313920e90999b5482e6e7dd1da0a18e5173e0",
+                      "size":  294
+                  },
+                  {
+                      "path":  "skills/paywalls/SKILL.md",
+                      "sha256":  "50c8f498d295645997a9722b11032405af787306d9fe2efb2631bcca39d3bf5b",
+                      "size":  5208
+                  },
+                  {
+                      "path":  "skills/pricing/agents/openai.yaml",
+                      "sha256":  "c47569df57e3aaf07e602709a4bb97fc04b98703988bc4d99045b8c0653c5ff4",
+                      "size":  291
+                  },
+                  {
+                      "path":  "skills/pricing/SKILL.md",
+                      "sha256":  "961ef0623a169c942dc2312679637d4ede2ac3994d346369b914084e007b6331",
+                      "size":  6614
+                  },
+                  {
+                      "path":  "skills/product-marketing/agents/openai.yaml",
+                      "sha256":  "13eb7531e63f2150e723e3a1d42b3798469069de6a6411ccf3d16eca199d52f1",
+                      "size":  303
+                  },
+                  {
+                      "path":  "skills/product-marketing/SKILL.md",
+                      "sha256":  "c61cf7c856a88c1cf8915954a77c02ed7ddd961b410a700f6e840696363fdff0",
+                      "size":  7204
+                  },
+                  {
+                      "path":  "skills/prospecting/agents/openai.yaml",
+                      "sha256":  "03e1cf4d06152952634342d62b160cbaf9da40c16c758531f627cf55dc18308b",
+                      "size":  297
+                  },
+                  {
+                      "path":  "skills/prospecting/SKILL.md",
+                      "sha256":  "c476c156e6523f1888a798e2c45c24f7e8e8f5811c7d3d29ea79df95a75fa0c8",
+                      "size":  14517
+                  },
+                  {
+                      "path":  "skills/referrals/agents/openai.yaml",
+                      "sha256":  "384b54c2e85e50aad3a27b24bb47f5202d916cf97d3186ce7ba655e1c5bd9e12",
+                      "size":  293
+                  },
+                  {
+                      "path":  "skills/referrals/SKILL.md",
+                      "sha256":  "713a2e5e3b01b20ab69d845c6fb0907f83a1e4770b326914f4f0a65a401305f1",
+                      "size":  7095
+                  },
+                  {
+                      "path":  "skills/revops/agents/openai.yaml",
+                      "sha256":  "028680e54068a454f4e8784b0f144594f95b76aceca8fe561a39d56f7da5fbf9",
+                      "size":  308
+                  },
+                  {
+                      "path":  "skills/revops/SKILL.md",
+                      "sha256":  "4e9b38786f542ab8c7b2698e2520f95d6a93701598d154e96a343f5592096ef2",
+                      "size":  15344
+                  },
+                  {
+                      "path":  "skills/seo-audit/agents/openai.yaml",
+                      "sha256":  "b1dc0ffc9c8556d2a52c5ed3309a7e8ad590dbc4c3e504decc152137ab1c20e1",
+                      "size":  288
+                  },
+                  {
+                      "path":  "skills/seo-audit/SKILL.md",
+                      "sha256":  "144c975355e6422b899fce3338a1662e8350f004ac00fd3fe9240748f1a53f75",
+                      "size":  2674
+                  },
+                  {
+                      "path":  "skills/social/agents/openai.yaml",
+                      "sha256":  "7cbdf7bfd2263f8b87bcbe4a370881224cab83210fc45c5239a82cb8e31fbedc",
+                      "size":  343
+                  },
+                  {
+                      "path":  "skills/social/SKILL.md",
+                      "sha256":  "8f98d76daa7f088c949474131d2db6dd7ada9b5582f10bbf36a009a085b10d70",
+                      "size":  14602
+                  },
+                  {
+                      "path":  "skills/video/agents/openai.yaml",
+                      "sha256":  "f9f8193ec8de90bcfd4d09c5dddbd30f1a7bf28956c637a973e268bac3132d49",
+                      "size":  280
+                  },
+                  {
+                      "path":  "skills/video/SKILL.md",
+                      "sha256":  "6f7d4388ea0463d2f8c767631cdc2f045ff97f761324796a50b70341eb970919",
+                      "size":  12977
+                  },
+                  {
+                      "path":  "skills/web-research/agents/openai.yaml",
+                      "sha256":  "7bd023e5ba8558c5a91010dfa29989c582f47f3cba3c64109b2aa1efed16b4ae",
+                      "size":  294
+                  },
+                  {
+                      "path":  "skills/web-research/SKILL.md",
+                      "sha256":  "1a2eadf3456ef8d62187d7bdaa995df0adfb4414a04a1e0fdcf3bfea3728858e",
+                      "size":  3496
+                  },
+                  {
+                      "path":  "templates/content-calendar.md",
+                      "sha256":  "a91bc7d1c52be37910a96cfe925c4b2f77c0455ff81db45ca33b021f7cf62bca",
+                      "size":  1753
+                  },
+                  {
+                      "path":  "templates/email-launch.md",
+                      "sha256":  "a1c0b0aee0989f5d62cd52e7f24b5eb527280cb93c113c1966c36857a33ef31d",
+                      "size":  2105
+                  },
+                  {
+                      "path":  "templates/email-nurture.md",
+                      "sha256":  "88cc1da6e1fb8d088b3d39db29375ec2330bd0261f87cbfa82f1af1766651437",
+                      "size":  2229
+                  },
+                  {
+                      "path":  "templates/email-welcome.md",
+                      "sha256":  "c63f65feb0944ab6382b4666e7a31c51b867d7ea87ae0b0119a18573942dec7d",
+                      "size":  2529
+                  },
+                  {
+                      "path":  "templates/launch-checklist.md",
+                      "sha256":  "1722b4e9aab9d23054ab9f2b256a2037c96015e611e9e69d43a75606d9af2ace",
+                      "size":  3139
+                  },
+                  {
+                      "path":  "templates/projects-root-bootstrap-AGENTS.md",
+                      "sha256":  "3130aefc80c0a4987d68f4817ef474715a46e3ce3248b0d4103d232f927650c4",
+                      "size":  2055
+                  },
+                  {
+                      "path":  "templates/proposal-template.md",
+                      "sha256":  "bec9fea972706f09966a14430169db61640d9dae42aec6ec8405e59b2d34ba8e",
+                      "size":  2546
+                  },
+                  {
+                      "path":  "templates/workspace-bootstrap-AGENTS.md",
+                      "sha256":  "e7e92639577ef51b42c14e1ddf2c02e2f08bdd217e69135f12068cae94b0c91a",
+                      "size":  2723
+                  }
+              ]
+}

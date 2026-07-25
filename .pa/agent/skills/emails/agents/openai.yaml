@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emails"
+  short_description: "Lifecycle ve kampanya email dizileri"
+  default_prompt: "In opencode'da, use the $emails skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

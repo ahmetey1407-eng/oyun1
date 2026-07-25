@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ad Creative"
+  short_description: "Kitle bazli reklam kreatif varyasyonlari"
+  default_prompt: "In opencode'da, use the $ad-creative skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

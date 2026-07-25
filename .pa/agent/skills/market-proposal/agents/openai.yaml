@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Proposal"
+  short_description: "Musteri pazarlama teklifi hazirlama"
+  default_prompt: "In opencode'da, use the $market-proposal skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

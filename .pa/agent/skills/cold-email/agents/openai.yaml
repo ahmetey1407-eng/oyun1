@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cold Email"
+  short_description: "B2B cold email ve takip dizileri"
+  default_prompt: "In opencode'da, use the $cold-email skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

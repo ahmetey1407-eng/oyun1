@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seo Audit"
+  short_description: "Teknik ve on-page SEO denetimi"
+  default_prompt: "In opencode'da, use the $seo-audit skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

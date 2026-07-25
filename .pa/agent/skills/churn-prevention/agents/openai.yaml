@@ -1,0 +1,4 @@
+interface:
+  display_name: "Churn Prevention"
+  short_description: "Churn azaltma ve reaktivasyon akislari"
+  default_prompt: "In opencode'da, use the $churn-prevention skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

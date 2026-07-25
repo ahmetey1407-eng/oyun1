@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pricing"
+  short_description: "Fiyatlandirma ve paketleme stratejisi"
+  default_prompt: "In opencode'da, use the $pricing skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

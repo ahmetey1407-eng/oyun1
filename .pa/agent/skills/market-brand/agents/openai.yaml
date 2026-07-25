@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Brand"
+  short_description: "Marka sesi ve ton analizi"
+  default_prompt: "In opencode'da, use the $market-brand skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

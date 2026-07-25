@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ai Seo"
+  short_description: "AI arama gorunurlugu optimizasyonu"
+  default_prompt: "In opencode'da, use the $ai-seo skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

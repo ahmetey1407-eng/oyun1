@@ -1,0 +1,4 @@
+interface:
+  display_name: "Directory Submissions"
+  short_description: "Urun dizini basvuru ve takip plani"
+  default_prompt: "In opencode'da, use the $directory-submissions skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

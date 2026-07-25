@@ -1,0 +1,11 @@
+{
+    "schema_version":  "1.0",
+    "repo_url":  "https://github.com/kocakburhan/PersonalAutonomy-opencode",
+    "source_agent_root":  "",
+    "channel":  "stable",
+    "requested_version":  "latest",
+    "installed_version":  "v5.5.2",
+    "update_policy":  "ask",
+    "installed_at":  "2026-07-25T04:18:56.5744019+03:00",
+    "installer":  "scripts/install-marketing-agent.ps1"
+}

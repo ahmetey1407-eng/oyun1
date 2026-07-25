@@ -1,0 +1,4 @@
+interface:
+  display_name: "Referrals"
+  short_description: "Referans ve davet programi tasarimi"
+  default_prompt: "In opencode'da, use the $referrals skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."

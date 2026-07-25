@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriting"
+  short_description: "Landing page ve urun sayfasi metni"
+  default_prompt: "In opencode'da, use the $copywriting skill in this workspace and save the output according to the PersonalAutonomy MVP folder contract. Default user-facing language is Turkish."
